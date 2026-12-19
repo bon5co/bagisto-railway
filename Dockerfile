@@ -8,7 +8,7 @@
 #     the upstream default admin@example.com / admin123,
 #   - a valid APP_KEY generated once onto the volume,
 #   - nginx bound to Railway's injected $PORT.
-FROM webkul/bagisto:2.4.3@sha256:e0f910c7c52ea7616c6f73fdf3307416039c5c676399933043fc63f89514bc13
+FROM webkul/bagisto:2.5.2@sha256:67bd718980a590ee0acee504740fda32ec0bc794588288f975d68959c3e4bff1
 
 # Literals a Railway template variable cannot carry: templateGenerate drops a
 # literal defaultValue and publishes the variable as a blank required field.
