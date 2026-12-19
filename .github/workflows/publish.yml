@@ -26,5 +26,5 @@ jobs:
           push: true
           provenance: false
           tags: |
-            ghcr.io/bon5co/bagisto-railway:2.4.3
+            ghcr.io/bon5co/bagisto-railway:2.5.2
             ghcr.io/bon5co/bagisto-railway:latest

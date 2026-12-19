@@ -1,6 +1,6 @@
 # bagisto-railway
 
-Wrapper image for deploying [Bagisto](https://bagisto.com) 2.4.3 on Railway.
+Wrapper image for deploying [Bagisto](https://bagisto.com) 2.5.2 on Railway.
 
 Upstream's `webkul/bagisto` image is pinned by digest. The wrapper adds four things
 a Railway deployment needs:
